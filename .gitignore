@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.env
+backend/.env
+backend/venv/
+backend/.venv/
+venv/
+__pycache__/
+*.pyc
+*.db
+.pytest_cache/
+.DS_Store
+# Local environment and editor files
+.env.*
+!.env.example
+.vscode/
+.idea/

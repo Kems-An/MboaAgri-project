@@ -1,0 +1,10 @@
+{
+  "name": "MboaAgri",
+  "short_name": "MboaAgri",
+  "description": "Generative AI-powered agricultural investment, farm management and marketplace platform for Cameroon.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FCF9F4",
+  "theme_color": "#23653A",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
